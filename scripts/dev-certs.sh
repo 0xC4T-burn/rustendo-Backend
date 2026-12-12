@@ -29,6 +29,11 @@ DNS.4=*.n.n.srv.nintendo.net
 DNS.5=*.lp1.t.npln.srv.nintendo.net
 DNS.6=localhost
 DNS.7=gamesync.npln.nintendo.net
+DNS.8=api.hac.lp1.acbaa.srv.nintendo.net
+DNS.9=web.sd.lp1.acbaa.srv.nintendo.net
+DNS.10=api-lp1.znc.srv.nintendo.net
+DNS.11=*.s.n.srv.nintendo.net
+DNS.12=*.npln.srv.nintendo.net
 IP.1=127.0.0.1
 EOF
 openssl req -newkey rsa:2048 -nodes -keyout server.key -out server.csr -subj "/CN=Rustendo"
